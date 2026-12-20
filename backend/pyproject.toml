@@ -1,0 +1,23 @@
+[project]
+name = "ai-preza"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi==0.168.0",
+    "httpx==0.29.0",
+    "langchain>=1.7.0",
+    "langchain-google-genai>=4.6.0",
+    "pydantic-settings==2.16.4",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+    "python-dotenv==1.2.4",
+    "python-pptx==1.0.2",
+    "uvicorn[standard]>=0.57.0",
+]
+
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = 'auto' # strict
+testpaths = ["tests"] 

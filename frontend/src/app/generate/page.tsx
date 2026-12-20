@@ -1,7 +1,9 @@
+import GeneratePage from "@/components/generate-section/main";
+
 const Page = () => {
   return (
     <>
-      <h1>Generated Page</h1>
+      <GeneratePage />
     </>
   );
 };
